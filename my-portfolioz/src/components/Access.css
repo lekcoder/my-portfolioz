@@ -1,0 +1,74 @@
+.access-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #0b0b0d;
+}
+
+.access-box {
+  background: #141417;
+  padding: 30px;
+  width: 380px;
+  max-height: 90vh;
+  border-radius: 12px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.access-switch {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.access-switch button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  background: #1c1c20;
+  color: white;
+  transition: 0.3s;
+}
+
+.access-switch .active {
+  background: #ff7b00;
+}
+
+.access-box h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.access-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+.main-btn {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #ff7b00;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.main-btn:hover {
+  background: #e66f00;
+}
+
+/* MOBILE */
+@media (max-width: 500px) {
+  .access-box {
+    width: 90%;
+  }
+}

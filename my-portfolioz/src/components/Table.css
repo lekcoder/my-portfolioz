@@ -1,0 +1,89 @@
+.table-section {
+  padding: 60px 20px;
+  background: #0e0e10;
+  color: white;
+}
+
+.table-title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.table-wrapper {
+  max-width: 1000px;
+  margin: auto;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #16161a;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+thead {
+  background: #1f1f24;
+}
+
+th,
+td {
+  padding: 14px 16px;
+  text-align: left;
+}
+
+th {
+  font-weight: 600;
+  font-size: 14px;
+  color: #ccc;
+}
+
+tbody tr {
+  border-bottom: 1px solid #2a2a30;
+}
+
+tbody tr:last-child {
+  border-bottom: none;
+}
+
+tbody tr:hover {
+  background: #1c1c22;
+}
+
+/* STATUS TAGS */
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.status.completed {
+  background: #1e7f4f;
+  color: #b6ffe1;
+}
+
+.status.in-progress {
+  background: #7a5c00;
+  color: #ffe9a3;
+}
+
+.status.planned {
+  background: #3a3a8f;
+  color: #d6d6ff;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  th,
+  td {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .table-title {
+    font-size: 22px;
+  }
+}
